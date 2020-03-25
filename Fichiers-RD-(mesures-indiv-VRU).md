@@ -13,3 +13,10 @@ Le status temps réel peut prendre les valeurs suivantes :
 	D : terminal présent    
 	H : Erreur interne    
 (Ce status n’est pas toujours bien géré par les équipements )  
+
+# Dimensionnement des fichiers Hmvl Frontaux VRU   
+Nombre de stations : 200   
+Nombre moyen de caractères par ligne (Identifiant de la station, 11 x Nombre de véhicules) : 50   
+Taille du fichier DRnnn: 10 Ko   
+Nombre de fichiers DRnnn par jour (toutes les 6 secondes) : 14 400   
+Le volume de données est de l’ordre de 150 Mo/jour ce qui est compatible avec un archivage dans le cloud.   
