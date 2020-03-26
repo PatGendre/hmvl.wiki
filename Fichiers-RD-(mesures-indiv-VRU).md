@@ -3,6 +3,12 @@
 2eme ligne Horodate au format unix (nombre de secondes depuis 01/01/1970)   
 A partir de la 3eme ligne : Index station sur 4 caractères, état station 1 caractère, 1 espace, trame Hmvl,status temps reel   
 
+trame HmVL de 11 caractères par véhicule avec   
+    1 caractère   = Numéro de voie   
+    4 caractères =  horodatage de passage (centièmes de secondes)   
+    3 caractères =  vitesse   
+    3 caractères =  longueur (en dm)   
+
 L’index de la station correspond à la colone B (Ix) du fichier Index_sol2.   
 L’état est égal à 0 si la station a répondu en moins de 150 ms, est égal à 2 si elle n’a pas répondu, si elle a répondu en plus de 150ms, si le format de la réponse est incorrect.   
 Exemple : 00900 2065806503420755071027@ correspond à la station index 9 (=M1j) qui a répondu   
