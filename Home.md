@@ -16,8 +16,16 @@ conda update conda
 2. créer un environnement pour le projet   
 `conda create -n hmvl     `
 `conda install -c anaconda notebook   `
-
 Il faut ensuite installer les packages 1 à 1 selon les besoins   
 Ex. pour utiliser hmvl-RD2csv.py   
 conda install click   
+
+3. Installer postgresql   
+cf. https://www.postgresql.org/download/linux/ubuntu/   
+sudo touch /etc/apt/sources.list.d/pgdg.list  
+add one line: deb http://apt.postgresql.org/pub/repos/apt/ bionic-pgdg main (for ubuntu 18/04)  
+sudo apt-get update   
+sudo apt-get install postgresql-11    
+
+
 
