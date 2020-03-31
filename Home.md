@@ -10,8 +10,7 @@ Explications ici:
 https://conda.io/projects/conda/en/latest/user-guide/install/index.html
 bash Miniconda3-latest-Linux-x86_64.sh   
 For changes to take effect, close and re-open your current shell.    
-conda update conda   
-
+`conda update conda   `   
 
 2. créer un environnement pour le projet   
 `conda create -n hmvl     `
@@ -33,10 +32,10 @@ Installer pgadmin https://www.pgadmin.org/download/pgadmin-4-apt/
 Installer l'extension timescale:
 https://docs.timescale.com/latest/getting-started/installation/ubuntu/installation-apt-ubuntu
 `sudo add-apt-repository ppa:timescale/timescaledb-ppa`
-`sudo apt-get update   `
-`sudo apt install timescaledb-postgresql-11   `
-`sudo timescaledb-tune   `
-`sudo service postgresql restart   `
+`sudo apt-get update   `   
+`sudo apt install timescaledb-postgresql-11   `   
+`sudo timescaledb-tune   `   
+`sudo service postgresql restart   `   
 change pg password:    
 `sudo -u postgres psql postgres   `   
 `# \password postgres   `   
