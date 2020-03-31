@@ -4,9 +4,17 @@ Le code des scripts est dans des fichiers ipynb exécutables sur un notebook pyt
 Pour installer un environnement python sur son poste, beaucoup de doc est disponible, notamment via [anaconda](https://docs.anaconda.com/anaconda/) ou [conda](https://conda.io/en/latest/).    
 
 Etapes...   
-installer conda   
-créer un environnement pour le projet   
-conda create -n hmvl   
-conda install -c anaconda notebook   
+1. installer conda (package manager)   
+ne pas forcément installer tout anaconda. Il faut surtout pandas.  
+Explications ici:   
+https://conda.io/projects/conda/en/latest/user-guide/install/index.html
+bash Miniconda3-latest-Linux-x86_64.sh   
+For changes to take effect, close and re-open your current shell.    
+conda update conda   
+
+
+2. créer un environnement pour le projet   
+'''conda create -n hmvl   
+conda install -c anaconda notebook'''   
 ...
 
