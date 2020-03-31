@@ -41,5 +41,7 @@ change pg password:
 `# \password postgres   `   
 `Enter new password:    `   
 
+4. Création d'un base de données hmvl   
+Le plus simple est d'utiliser l'interface graphique de pgadmin4    
 
 
