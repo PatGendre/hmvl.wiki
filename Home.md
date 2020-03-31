@@ -21,7 +21,7 @@ conda install click
 
 3. Installer postgresql   
 cf. https://www.postgresql.org/download/linux/ubuntu/   
-sudo touch /etc/apt/sources.list.d/pgdg.list  
+sudo touch /etc/apt/sources.list.d/pgdg.list   
 add one line: deb http://apt.postgresql.org/pub/repos/apt/ bionic-pgdg main (for ubuntu 18/04)  
 `sudo apt-get update   `
 `sudo apt-get install postgresql-11   `
@@ -29,11 +29,11 @@ add one line: deb http://apt.postgresql.org/pub/repos/apt/ bionic-pgdg main (for
 `sudo service postgresql status    `
 Installer pgadmin https://www.pgadmin.org/download/pgadmin-4-apt/   
 `sudo apt-get install pgadmin4 `  
-Installer l'extension timescale:
-https://docs.timescale.com/latest/getting-started/installation/ubuntu/installation-apt-ubuntu
-`sudo add-apt-repository ppa:timescale/timescaledb-ppa`
-`sudo apt-get update   `   
-`sudo apt install timescaledb-postgresql-11   `   
+Installer l'extension timescale:   
+https://docs.timescale.com/latest/getting-started/installation/ubuntu/installation-apt-ubuntu   
+`sudo add-apt-repository ppa:timescale/timescaledb-ppa`   
+`sudo apt-get update   `     
+`sudo apt install timescaledb-postgresql-11   `    
 `sudo timescaledb-tune   `   
 `sudo service postgresql restart   `   
 change pg password:    
