@@ -14,8 +14,8 @@ conda update conda
 
 
 2. créer un environnement pour le projet   
-'''conda create -n hmvl   
-conda install -c anaconda notebook'''   
+`conda create -n hmvl   
+conda install -c anaconda notebook`   
 ...
 
 Il faut ensuite installer les packages 1 à 1 selon les besoins   
