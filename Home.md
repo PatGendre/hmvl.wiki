@@ -38,9 +38,9 @@ https://docs.timescale.com/latest/getting-started/installation/ubuntu/installati
 `sudo timescaledb-tune   `
 `sudo service postgresql restart   `
 change pg password:    
-sudo -u postgres psql postgres   
-# \password postgres   
-Enter new password:    
+`sudo -u postgres psql postgres   `
+`# \password postgres   `
+`Enter new password:    `
 
 
 
