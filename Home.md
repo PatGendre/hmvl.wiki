@@ -42,6 +42,8 @@ change pg password:
 `Enter new password:    `   
 
 4. Création d'un base de données hmvl   
-Le plus simple est d'utiliser l'interface graphique de pgadmin4    
+Possible via l'interface graphique de pgadmin4    
+ou en ligne de commandes:   
+https://docs.timescale.com/latest/getting-started/setup    
 
 
