@@ -25,7 +25,9 @@ cf. https://www.postgresql.org/download/linux/ubuntu/
 sudo touch /etc/apt/sources.list.d/pgdg.list  
 add one line: deb http://apt.postgresql.org/pub/repos/apt/ bionic-pgdg main (for ubuntu 18/04)  
 sudo apt-get update   
-sudo apt-get install postgresql-11    
+sudo apt-get install postgresql-11   
+à noter que l'install lance un service postgres, ce qu'on peut vérifier en faisant:   
+sudo service postgresql status     
 
 
 
