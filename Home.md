@@ -18,3 +18,7 @@ conda update conda
 conda install -c anaconda notebook'''   
 ...
 
+Il faut ensuite installer les packages 1 à 1 selon les besoins
+Ex. pour utiliser hmvl-RD2csv.py
+conda install click
+
