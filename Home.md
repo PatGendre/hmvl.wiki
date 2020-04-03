@@ -50,7 +50,7 @@ Création d'une table avec les données individuelles lues dans les fichiers RD.
 `CREATE TABLE "hmvl"(   
     horodate_id TEXT,   
     hdt TIMESTAMPTZ NOT NULL,   
-    station CHAR(3),   
+    station CHAR(4),   
     status CHAR(1),   
     voie CHAR(1),  
     vitesse REAL,   
