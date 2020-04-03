@@ -4,7 +4,7 @@ Le code des scripts est dans des fichiers ipynb exécutables sur un notebook pyt
 Pour installer un environnement python sur son poste, beaucoup de doc est disponible, notamment via [anaconda](https://docs.anaconda.com/anaconda/) ou [conda](https://conda.io/en/latest/).    
 
 Etapes...   
-1. installer conda (package manager)   
+### 1. installer conda (package manager)   
 ne pas forcément installer tout anaconda. Il faut surtout pandas.  
 Explications ici:   
 https://conda.io/projects/conda/en/latest/user-guide/install/index.html
@@ -12,14 +12,14 @@ bash Miniconda3-latest-Linux-x86_64.sh
 For changes to take effect, close and re-open your current shell.    
 `conda update conda   `   
 
-2. créer un environnement pour le projet   
+### 2. créer un environnement pour le projet   
 `conda create -n hmvl     `
 `conda install -c anaconda notebook   `
 Il faut ensuite installer les packages 1 à 1 selon les besoins   
 Ex. pour utiliser hmvl-RD2csv.py   
 conda install click   
 
-3. Installer postgresql   
+### 3. Installer postgresql   
 cf. https://www.postgresql.org/download/linux/ubuntu/   
 sudo touch /etc/apt/sources.list.d/pgdg.list   
 add one line: deb http://apt.postgresql.org/pub/repos/apt/ bionic-pgdg main (for ubuntu 18/04)  
@@ -41,9 +41,21 @@ change pg password:
 `# \password postgres   `   
 `Enter new password:    `   
 
-4. Création d'un base de données hmvl   
+### 4. Création d'une base de données hmvl   
 Possible via l'interface graphique de pgadmin4    
 ou en ligne de commandes:   
 https://docs.timescale.com/latest/getting-started/setup    
-
+Création d'un rôle (dirmed) pour écrire dans la base.   
+Création d'une table avec les données individuelles lues dans les fichiers RD.    
+`CREATE TABLE "hmvl"(
+    horodate_id TEXT,
+    hdt TIMESTAMPTZ NOT NULL,
+    station CHAR(3),
+    status CHAR(1),
+    voie CHAR(1),
+    vitesse REAL,
+    longueur REAL
+);
+SELECT create_hypertable('hmvl', 'hdt');
+CREATE INDEX ON hmvl(station, hdt DESC);`
 
