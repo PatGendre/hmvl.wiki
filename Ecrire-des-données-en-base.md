@@ -16,4 +16,6 @@ On constate que:
 - il y a des fichiers RDxxx (sans _100 ou _200) qui ont parfois 64 lignes, parfois 2 lignes (date)
 -> il faut comprendre à quoi ça correspond avant de faire un import massif, et pour implémenter d'éventuels contrôles sur les données
 
-## 1. écriture d'un fichier RD dans une base postgresql    [Ce script](https://github.com/PatGendre/hmvl/blob/master/hmvl_RD2csv.py) écrit le contenu d'un fichier RD en base.   
+## 1. écriture d'un fichier RD dans une base postgresql    
+
+[Ce script](https://github.com/PatGendre/hmvl/blob/master/hmvl_RD2csv.py) écrit le contenu d'un fichier RD en base.   
