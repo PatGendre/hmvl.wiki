@@ -53,10 +53,11 @@ Création d'une table avec les données individuelles lues dans les fichiers RD.
     station CHAR(4),   
     status CHAR(1),   
     voie CHAR(1),  
-    vitesse REAL,   
+    vitesse REAL,
     longueur REAL,
     statutTR CHAR(1)  
 );  
 SELECT create_hypertable('hmvl', 'hdt');   
-CREATE INDEX ON hmvl(station, hdt DESC);`  
+CREATE INDEX ON hmvl(station, hdt DESC);
+GRANT ALL ON hmvl TO dirmed`  
 
