@@ -47,7 +47,7 @@ ou en ligne de commandes:
 https://docs.timescale.com/latest/getting-started/setup    
 Création d'un rôle (dirmed) pour écrire dans la base.   
 Création d'une table avec les données individuelles lues dans les fichiers RD.    
-`CREATE TABLE "hmvl"(   
+```CREATE TABLE "hmvl"(   
     horodate_id TEXT,   
     hdt TIMESTAMPTZ NOT NULL,   
     station CHAR(4),   
@@ -56,8 +56,10 @@ Création d'une table avec les données individuelles lues dans les fichiers RD.
     vitesse REAL,
     longueur REAL,
     statutTR CHAR(1)  
-);  
-SELECT create_hypertable('hmvl', 'hdt');   
+);    
+SELECT create_hypertable('hmvl', 'hdt');    
 CREATE INDEX ON hmvl(station, hdt DESC);
-GRANT ALL ON hmvl TO dirmed`  
-
+GRANT ALL ON hmvl TO dirmed;    
+CREATE TABLE "log_imports"( fichier TEXT, horodate TIMESTAMPTZ NOT NULL, nbmes INT);
+GRANT ALL ON log_imports TO dirmed;
+```  
