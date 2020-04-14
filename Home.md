@@ -46,7 +46,7 @@ Possible via l'interface graphique de pgadmin4
 ou en ligne de commandes:   
 https://docs.timescale.com/latest/getting-started/setup    
 Création d'un rôle (dirmed) pour écrire dans la base.   
-Création d'une table avec les données individuelles lues dans les fichiers RD, et d'une table log_imports.   
+Création d'une table avec les données individuelles lues dans les fichiers RD, et d'une table log_imports, ainsi que d'une table avec les codes des stations VRU définies dans le fichier cdSt.csv.     
     
 ```CREATE TABLE "hmvl"(   
     horodate_id TEXT,   
@@ -63,4 +63,7 @@ CREATE INDEX ON hmvl(station, hdt DESC);
 GRANT ALL ON hmvl TO dirmed;    
 CREATE TABLE "log_imports"( fichier TEXT, horodate TIMESTAMPTZ NOT NULL, nbmes INT);
 GRANT ALL ON log_imports TO dirmed;
+CREATE TABLE "code_station"( code INT, station CHAR(3));
+GRANT ALL ON code_station TO dirmed;
+COPY code_station FROM 'cdSt.csv' DELIMITER (';') HEADER;
 ```  
