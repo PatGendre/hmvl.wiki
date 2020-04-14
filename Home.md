@@ -46,7 +46,8 @@ Possible via l'interface graphique de pgadmin4
 ou en ligne de commandes:   
 https://docs.timescale.com/latest/getting-started/setup    
 Création d'un rôle (dirmed) pour écrire dans la base.   
-Création d'une table avec les données individuelles lues dans les fichiers RD.    
+Création d'une table avec les données individuelles lues dans les fichiers RD, et d'une table log_imports.   
+    
 ```CREATE TABLE "hmvl"(   
     horodate_id TEXT,   
     hdt TIMESTAMPTZ NOT NULL,   
