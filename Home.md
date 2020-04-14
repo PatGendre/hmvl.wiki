@@ -65,5 +65,5 @@ CREATE TABLE "log_imports"( fichier TEXT, horodate TIMESTAMPTZ NOT NULL, nbmes I
 GRANT ALL ON log_imports TO dirmed;
 CREATE TABLE "code_station"( code INT, station CHAR(3));
 GRANT ALL ON code_station TO dirmed;
-COPY code_station FROM 'cdSt.csv' DELIMITER (';') HEADER;
+COPY code_station FROM 'cdSt.csv' CSV DELIMITER (',') HEADER;
 ```  
