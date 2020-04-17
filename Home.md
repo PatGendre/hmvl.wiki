@@ -61,7 +61,7 @@ Création d'une table avec les données individuelles lues dans les fichiers RD,
 SELECT create_hypertable('hmvl', 'hdt');    
 CREATE INDEX ON hmvl(station, hdt DESC);
 GRANT ALL ON hmvl TO dirmed;    
-CREATE TABLE "log_imports"( fichier TEXT, horodate TIMESTAMPTZ NOT NULL, nbmes INT);
+CREATE TABLE "log_imports"( fichier TEXT, horodate TIMESTAMPTZ NOT NULL, nbmes BIGINT, firstid BIGINT, lastid BIGINT);
 GRANT ALL ON log_imports TO dirmed;
 CREATE TABLE "code_station"( code INT, station CHAR(3));
 GRANT ALL ON code_station TO dirmed;
