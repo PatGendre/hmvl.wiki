@@ -5,8 +5,8 @@ A partir de la 3eme ligne : Index station sur 4 caractères, état station 1 ca
 
 trame HmVL de 11 caractères par véhicule avec   
     1 caractère   = Numéro de voie   
-    4 caractères =  horodatage de passage (centièmes de secondes)   
-    3 caractères =  vitesse   
+    4 caractères =  horode de passage (centièmes de secondes)   
+    3 caractères =  vitesse (en km/h)   
     3 caractères =  longueur (en dm)   
 
 L’index de la station correspond à la colone B (Ix) du fichier Index_sol2.   
