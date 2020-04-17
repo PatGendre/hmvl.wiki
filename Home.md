@@ -49,7 +49,7 @@ Création d'un rôle (dirmed) pour écrire dans la base.
 Création d'une table avec les données individuelles lues dans les fichiers RD, et d'une table log_imports, ainsi que d'une table avec les codes des stations VRU définies dans le fichier cdSt.csv.     
     
 ```CREATE TABLE "hmvl"(  
-    id BIGSERIAL PRIMARY KEY,  
+    id BIGSERIAL,  
     horodate_id TEXT,   
     hdt TIMESTAMPTZ NOT NULL,   
     station CHAR(4),  
