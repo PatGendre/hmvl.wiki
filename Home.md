@@ -48,22 +48,24 @@ https://docs.timescale.com/latest/getting-started/setup
 Création d'un rôle (dirmed) pour écrire dans la base.   
 Création d'une table avec les données individuelles lues dans les fichiers RD, et d'une table log_imports, ainsi que d'une table avec les codes des stations VRU définies dans le fichier cdSt.csv.     
     
-```CREATE TABLE "hmvl"(   
+```CREATE TABLE "hmvl"(  
+    id BIGSERIAL PRIMARY KEY,  
     horodate_id TEXT,   
     hdt TIMESTAMPTZ NOT NULL,   
-    station CHAR(4),   
+    station CHAR(4),  
     status CHAR(1),   
     voie CHAR(1),  
     vitesse REAL,
     longueur REAL,
     statutTR CHAR(1)  
 );    
-SELECT create_hypertable('hmvl', 'hdt');    
-CREATE INDEX ON hmvl(station, hdt DESC);
 GRANT ALL ON hmvl TO dirmed;    
+GRANT USAGE, SELECT ON SEQUENCE hmvl_id_seq TO dirmed;   
+SELECT create_hypertable('hmvl', 'hdt');    
+CREATE INDEX ON hmvl(station, hdt DESC);  
 CREATE TABLE "log_imports"( fichier TEXT, horodate TIMESTAMPTZ NOT NULL, nbmes BIGINT, firstid BIGINT, lastid BIGINT);
-GRANT ALL ON log_imports TO dirmed;
-CREATE TABLE "code_station"( code INT, station CHAR(3));
-GRANT ALL ON code_station TO dirmed;
+GRANT ALL ON log_imports TO dirmed;   
+CREATE TABLE "code_station"( code INT, station CHAR(3));   
+GRANT ALL ON code_station TO dirmed;    
 COPY code_station FROM 'cdSt.csv' CSV DELIMITER (',') HEADER;
 ```  
