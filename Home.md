@@ -48,7 +48,8 @@ https://docs.timescale.com/latest/getting-started/setup
 Création d'un rôle (dirmed) pour écrire dans la base.   
 Création d'une table avec les données individuelles lues dans les fichiers RD, et d'une table log_imports, ainsi que d'une table avec les codes des stations VRU définies dans le fichier cdSt.csv.     
     
-```CREATE TABLE "hmvl"(  
+```   
+    CREATE TABLE "hmvl"(  
     id BIGSERIAL,  
     horodate_id TEXT,   
     hdt TIMESTAMPTZ NOT NULL,   
