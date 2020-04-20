@@ -1,6 +1,15 @@
 # Format des fichiers
-un fichier csv par minute et par station est généré
-Nommage du fichier jj_rgs_sens
+on suppose qu'on a:   
+un répertoire labocom par jour (dans un répertoire AAAA-MM-HH)     
+un fichier csv (séparateur ;) par station rgs et par sens   
+Nommage du fichier jj_rgs_sens   
+Apparemment le sens est toujours 1 (sans doute les stations mesurent toutes les 2 sens de circulation)   
+Chaque ligne contient les colonnes HORODATE, Milli, RGS, REQUETE, DELAI, REPONSE   
+RGS doit avoir la même valeur que rgs du nom de fichier   
+L'horodate est une heure entre 00:00 et 23:59   
+On n'utilise pas les colonnes Milli ni Délai, on ne sait pas à quoi elles servent.   
+On n'utilise que les lignes qui ont comme REQUETE "MI 1"    
+La REPONSE a la même forme de trame avec nx 11 caractères que dans les fichiers RD   
 
 ## Dimensionnement des fichiers Hmvl Frontaux Labocom
 Nombre de stations : 8
