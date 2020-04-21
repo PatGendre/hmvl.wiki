@@ -4,8 +4,8 @@
 A partir de la 3eme ligne : Index station sur 4 caractères, état station 1 caractère, 1 espace, trame Hmvl,status temps reel   
 
 trame HmVL de 11 caractères par véhicule avec   
-    1 caractère   = Numéro de voie   
-    4 caractères =  horode de passage (centièmes de secondes)   
+    1 caractère  = Numéro de voie   
+    4 caractères =  horodate de passage (centièmes de secondes)   
     3 caractères =  vitesse (en km/h)   
     3 caractères =  longueur (en dm)   
 
