@@ -9,7 +9,7 @@ RGS doit avoir la même valeur que rgs du nom de fichier
 L'horodate est une heure entre 00:00 et 23:59   
 On n'utilise pas les colonnes Milli ni Délai, on ne sait pas à quoi elles servent.   
 On n'utilise que les lignes qui ont comme REQUETE "MI 1"    
-La REPONSE a la même forme de trame avec nx 11 caractères que dans les fichiers RD   
+La REPONSE a [la même forme de trame avec nx 11 caractères que dans les fichiers RD](https://github.com/PatGendre/hmvl/wiki/Fichiers-RD-(mesures-indiv-VRU))   
 
 ## Dimensionnement des fichiers Hmvl Frontaux Labocom
 Nombre de stations : 8
