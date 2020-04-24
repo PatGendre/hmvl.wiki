@@ -1,4 +1,6 @@
 # Format des fichiers RD
+
+
 1ere ligne : Horodate en clair   
 2eme ligne Horodate au format unix (nombre de secondes depuis 01/01/1970)   
 A partir de la 3eme ligne : Index station sur 4 caractères, état station 1 caractère, 1 espace, trame Hmvl,status temps reel   
@@ -23,6 +25,14 @@ Le status temps réel peut prendre les valeurs suivantes :
 # Dimensionnement des fichiers Hmvl Frontaux VRU   
 Nombre de stations : 200   
 Nombre moyen de caractères par ligne (Identifiant de la station, 11 x Nombre de véhicules) : 50   
-Taille du fichier DRnnn: 10 Ko   
-Nombre de fichiers DRnnn par jour (toutes les 6 secondes) : 14 400   
+Taille du fichier RDnnn: 10 Ko   
+Nombre de fichiers RDnnn par jour (toutes les 6 secondes) : 14 400   
 Le volume de données est de l’ordre de 150 Mo/jour ce qui est compatible avec un archivage dans le cloud.   
+
+# détail sur les données   
+On peut avoir des vitesses ou longueurs vides (blancs remplaçant les valeurs): lors de passage à cheval de véhicules, de mauvais placement de boucle ou d'erreur de l'équipement.   
+Une étoile en milieu de trame signifie que la trame a été reçue en plusieurs blocs.    
+Le fichier de paramétrage pour que tu retrouves les points de mesures sur lesquels les données sont associées (onglet station, association station voie,  association voie - point de mesure.   
+Par exemple la station M8F gère deux sens avec deux points de mesure (M8Fsens 1 et M8f sens 2)    
+dans l'onglet association station voie tu vas retrouver  voie 0 pour voie lente pm M8F, voie 1 voie médiane pm M8F, voie 2 voie rapide pour M8F voie 3 pour voie lente pm M8f, voie 4 voie médiane pm M8f voie 5 voie rapide voie pm M8f.   
+  
