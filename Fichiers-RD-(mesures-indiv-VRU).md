@@ -1,5 +1,11 @@
-# Format des fichiers RD
+ # organisation des fichiers RD
+- les fichiers sont envoyés sur le serveurs dans un répertoire pour chaque jour AAAA-MM-JJ, 2 fois par heure dans un répertoire HH-MM, comprenant lui même 2 sous-répertoires rdc_0 et rdc_1   
+- un script copie les données à la minute 01 et 31 vers le serveur. Ce sont des fichiers tournants de numérotés de 0 à 299. C'est le serveur Sagt qui donne le numéro du fichier à écrire aux frontaux donc la copie n'est pas synchrone. Il y a des doublons dans les fichiers envoyés.   
+- Les répertoires rdc_0 et rdc_1 sont uniquement des répertoires temporaires, ils pourraient être fusionnés.
 
+- On trouve aussi des fichiers .bad, RD_xxx_BadIx_100/200 et des fichiers RD_xxx (sans _100 ou _200), avec des dates anciennes:  il ne faut pas en tenir compte.    
+   
+# Format des fichiers RD   
 
 1ere ligne : Horodate en clair   
 2eme ligne Horodate au format unix (nombre de secondes depuis 01/01/1970)   
@@ -24,6 +30,7 @@ Le status temps réel peut prendre les valeurs suivantes :
 
 # Dimensionnement des fichiers Hmvl Frontaux VRU   
 Nombre de stations : 200   
+les fichiers RD font 80 lignes       
 Nombre moyen de caractères par ligne (Identifiant de la station, 11 x Nombre de véhicules) : 50   
 Taille du fichier RDnnn: 10 Ko   
 Nombre de fichiers RDnnn par jour (toutes les 6 secondes) : 14 400   
