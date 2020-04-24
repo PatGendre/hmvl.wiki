@@ -27,6 +27,6 @@ Le fichier [hmvl2pg.py](https://github.com/PatGendre/hmvl/blob/master/jourhmvl2p
 - hmvl2pg importe un seul fichier RD   
 - labocom2pg importe un seul fichier csv Labocom   
 
-Lire les données en base
+## 3. Lire les données en base   
 Ensuite il est facile de lire les données en base depuis une console python.
 [Ce notebook](https://github.com/PatGendre/hmvl/blob/master/essais-pandas-hmvl.ipynb) montre des exemples d'utilisation des données.
