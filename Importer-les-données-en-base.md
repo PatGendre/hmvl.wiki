@@ -27,6 +27,10 @@ Le fichier [hmvl2pg.py](https://github.com/PatGendre/hmvl/blob/master/jourhmvl2p
 - hmvl2pg importe un seul fichier RD   
 - labocom2pg importe un seul fichier csv Labocom   
 
+La commande suivante lancera l'importation en base de la journée de données du 2/4   
+Attention le script sera à revoir pour prendre en compte la nouvelle organisation des données.   
+`python jourhmvl2pg.py --jour "2020-04-02"`       
+
 ## 3. Lire les données en base   
 Ensuite il est facile de lire les données en base depuis une console python.
 [Ce notebook](https://github.com/PatGendre/hmvl/blob/master/essais-pandas-hmvl.ipynb) montre des exemples d'utilisation des données.
