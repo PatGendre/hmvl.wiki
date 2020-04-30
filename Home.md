@@ -11,3 +11,6 @@ Ce wiki décrit:
 - les étapes pour [installer les outils](https://github.com/PatGendre/hmvl/wiki/1.-Installer-un-environnement-de-travail) (sur un PC ou sur un serveur)   
 - comment [importer les données en base](https://github.com/PatGendre/hmvl/wiki/2.-Importer-les-donn%C3%A9es-en-base)    
 - comment [accéder aux données en base](https://github.com/PatGendre/hmvl/wiki/3.-Qualifier-les-donn%C3%A9es)   
+- les règles de [qualification des données](https://github.com/PatGendre/hmvl/wiki/3.-Qualifier-les-donn%C3%A9es)   
+- les méthodes d'agrégation des données (à venir)   
+- des outils de visualisation des données (à venir)   
