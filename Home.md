@@ -3,6 +3,7 @@
 Ce projet est spécifique aux données de la DIRMED mais certains scripts pourraient être réutilisables par d'autres exploitants routiers, une fois consolidés.   
 
 Le projet consiste à mettre en base de données les données individuelles de trafic afin de pouvoir les qualifier et les traiter pour des analyses.    
+Les outils retenus pour le projet sont postgresql pour la BD, le langage python avec sa librairie pandas pour le traitement des données.   
 
 Ce wiki décrit:   
 
